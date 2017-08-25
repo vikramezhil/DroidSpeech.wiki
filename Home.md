@@ -1,6 +1,6 @@
 ## Welcome to DroidSpeech wiki!
 
-### Documentation
+### Documentation Chapters
 
 * [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
 
