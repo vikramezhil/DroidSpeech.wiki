@@ -4,6 +4,6 @@
 
 * [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
 
-* [Permissions](https://github.com/vikramezhil/DroidSpeech/wiki/3.-Permissions)
+* [Permissions](https://github.com/vikramezhil/DroidSpeech/wiki/2.-Permissions)
 
-* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
+* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/3.-Example)
