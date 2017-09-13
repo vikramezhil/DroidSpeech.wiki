@@ -6,4 +6,6 @@
 
 * [Permissions](https://github.com/vikramezhil/DroidSpeech/wiki/2.-Permissions)
 
+* [Recognition Progress View](https://github.com/vikramezhil/DroidSpeech/wiki/Recognition-Progress-View)
+
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/3.-Example)
