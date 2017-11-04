@@ -8,6 +8,8 @@
 
 * [Recognition Progress View](https://github.com/vikramezhil/DroidSpeech/wiki/3.-Recognition-Progress-View)
 
-* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
+* [Localizations](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Localizations)
+
+* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/5.-Example)
 
 * [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidSpeech/v2.0.1/javadoc/)
