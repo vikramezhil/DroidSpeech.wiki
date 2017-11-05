@@ -12,4 +12,4 @@
 
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/5.-Example)
 
-* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidSpeech/v2.0.2/javadoc/)
+* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidSpeech/v2.0.3/javadoc/)
